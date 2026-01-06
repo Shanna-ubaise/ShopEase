@@ -1,0 +1,19 @@
+meta {
+  name: get logined user
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://127.0.0.1:8000/user/
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU5NDExMDcwLCJpYXQiOjE3NTk0MTEwMTAsImp0aSI6IjZlNjM4Yjk4MzA5ZTQ3OTNiOTdiNWE3OWZkNjdiNjM1IiwidXNlcl9pZCI6IjIifQ.CHJsiDafeKXJ41UtiDRocrQnOuwjBQ9TiHeunRPEeU4
+}
+
+settings {
+  encodeUrl: true
+}

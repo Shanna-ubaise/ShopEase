@@ -1,0 +1,32 @@
+meta {
+  name: post
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://127.0.0.1:8000/cart/add/
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYwNTIyNDUxLCJpYXQiOjE3NjA1MjIzOTEsImp0aSI6IjVkNTg1OTc1MTM5MjRlOTg4YzM4MzI0NWE4YWZhMTU5IiwidXNlcl9pZCI6IjIifQ.1tl5l_bIuq4Thn_4SbQy0dSMmiG4YOuDx53w7LBqsRA
+}
+
+body:json {
+  {
+    "product_id": 1,
+    "name": "Product Name",
+    "brand": "Brand Name",     // optional
+    "price": 499,
+    "size": "M",
+    "quantity": 1,
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRqy6tc4Nx2JMBQzxMgyWNyimw58Y9h4t264Xy98AzGy42yEvdPubntTAZ91Ho79DSyP07Id2WzX3gJ7NqGZnJ2AiUQtOYKiUnt_8EUxFI"
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+}

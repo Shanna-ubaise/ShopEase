@@ -1,0 +1,19 @@
+meta {
+  name: get
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://127.0.0.1:8000/orders/
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYwNTI4OTU2LCJpYXQiOjE3NjA1Mjg4MzYsImp0aSI6IjMwZjIyZDFiM2QzYTQxYmQ5NmZkNjdjM2JhMDZjOTQyIiwidXNlcl9pZCI6IjQifQ.B7aA5Tgq_KGX8WSfLaIjgbWC6zKw_vKuzV5fvxb3j90
+}
+
+settings {
+  encodeUrl: true
+}

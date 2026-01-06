@@ -1,0 +1,19 @@
+meta {
+  name: sale
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://127.0.0.1:8000/api/sales-summary/
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYxMDQ4MzQ4LCJpYXQiOjE3NjEwNDgyMjgsImp0aSI6ImY5YjEyMjdkNWNkOTRkNDdiZTEyN2NiMTQ0OWVkZGUwIiwidXNlcl9pZCI6IjUifQ.H0IqKl3bNMQRYihPUuINOz0l0_KlOoU406ajcVvY4LQ
+}
+
+settings {
+  encodeUrl: true
+}
